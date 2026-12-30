@@ -5,21 +5,21 @@
 class Beanstalk < Formula
   desc "Terminal-native implementation of the Beans task-file format"
   homepage "https://github.com/kpb/beanstalk"
-  version "0.7.0"
+  version "0.8.0"
   license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kpb/beanstalk/releases/download/v0.7.0/beanstalk_0.7.0_darwin_amd64.tar.gz"
-      sha256 "99e38d4f8ba7970047198a2d4005621ed81ccd5904b759e919c1eba9f0c018f2"
+      url "https://github.com/kpb/beanstalk/releases/download/v0.8.0/beanstalk_0.8.0_darwin_amd64.tar.gz"
+      sha256 "86071b55b8d16ff380b6200baed37886c91510ef95ec909f9a793514d6b42732"
 
       define_method(:install) do
         bin.install "beanstalk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kpb/beanstalk/releases/download/v0.7.0/beanstalk_0.7.0_darwin_arm64.tar.gz"
-      sha256 "b10705a4fbdf734082ab541f99f88d73f12ecc33b23a92973d3bfd84f0ed99ce"
+      url "https://github.com/kpb/beanstalk/releases/download/v0.8.0/beanstalk_0.8.0_darwin_arm64.tar.gz"
+      sha256 "c52090cd76c64d383201d91ae09a1c4d1e58da10497be253965215ce78c04ea7"
 
       define_method(:install) do
         bin.install "beanstalk"
@@ -29,15 +29,15 @@ class Beanstalk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kpb/beanstalk/releases/download/v0.7.0/beanstalk_0.7.0_linux_amd64.tar.gz"
-      sha256 "4c109c2f2cec72c5f5a22ad20f736d978306ec9e207f906023952b74154f430e"
+      url "https://github.com/kpb/beanstalk/releases/download/v0.8.0/beanstalk_0.8.0_linux_amd64.tar.gz"
+      sha256 "50fcd755f2f825a830ac4602c4fd49cef6dfd6a34d9e253500d705b6eb83c830"
       define_method(:install) do
         bin.install "beanstalk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kpb/beanstalk/releases/download/v0.7.0/beanstalk_0.7.0_linux_arm64.tar.gz"
-      sha256 "2654b836895b86f0063a3cce3abd14c7dc2f512d261a8df75a624b4e63b3b5d5"
+      url "https://github.com/kpb/beanstalk/releases/download/v0.8.0/beanstalk_0.8.0_linux_arm64.tar.gz"
+      sha256 "2d1e6465ffce429ac10eee9e3d7f309776ce9997f64e06a08842b9a4930cefd4"
       define_method(:install) do
         bin.install "beanstalk"
       end
